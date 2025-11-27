@@ -1,6 +1,6 @@
 baseURL = "https://www.example.org/"
 theme = "hugo-apero"
-languageCode = "en"
+languageCode = "es"
 title = "Mi sitio"
 author = "Eduardo Adame"
 copyright = "" # set to override the auto generated copyright using org info and now year
@@ -29,11 +29,11 @@ enableEmoji = true
     style = "github"
     
 [params]
-  orgName = "Eduardo Adame Serrano"
+  orgName = "Eduardo Adame Serrano (de memeshita)"
   orgLocal = "Ciudad de México"
   description = "Sitio web creado para la publicación de proyectos personales sobre temas actuariales"
-  favicon = "/img/favicon.ico"
-  logo = "/img/blogophonic-mark-dark.png"
+  favicon = "/img/dados-negros.jpeg"
+  logo = "/img/dados-negros.jpeg"
   mainSections = ["Blog", "Proyectos"]
   navallcaps = true
   # show/hide social icons in site header & footer
@@ -42,21 +42,20 @@ enableEmoji = true
   socialInFooter = true
   # Default image for social sharing and search engines. 
   # Place image file in `static` folder and specify image name here.
-  sharing_image = "/img/papillons.jpg"
+  sharing_image = "/img/murcieltheago.jpg"
   # Twitter username (without @). Used when a visitor shares your site on Twitter.
-  twitter = "apreshill"
+  twitter = "e__adame"
   
   # use a built-in color theme
   # one of: earth / forest / grayscale / magma / paper / peach / plum /
   #         poppy / primer / sky / violet / water 
-  theme = "sky"
-  
+  theme = "primer"
   # or, leave theme empty & make your own palette
   # see docs at https://hugo-apero.netlify.app/blog/color-themes/
   # the custom scss file must be in the assets/ folder
   # add the filename name here, without extension
   # to use hex colors instead of named tachyons colors, include "hex" in filename
-  custom_theme = "" 
+  custom_theme = "hex-colors" 
   
   # use an embedded font-family
   # serif options: Fraunces / EB Garamond / Bitter
@@ -106,31 +105,11 @@ enableEmoji = true
   [[params.social]]
       icon      = "github" # icon name without the 'fa-'
       icon_pack = "fab"
-      url       = "https://github.com/apreshill/apero"
-  [[params.social]]
-      icon      = "bluesky" # icon name without the 'fa-'
-      icon_pack = "fab"
-      url       = "https://bsky.app/"
-  [[params.social]]
-      icon      = "instagram" # icon name without the 'fa-'
-      icon_pack = "fab"
-      url       = "https://www.instagram.com/explore/tags/apero/"
+      url       = "https://github.com/EduardoAdame"
   [[params.social]]
       icon      = "x-twitter" # icon name without the 'fa-'
       icon_pack = "fab"
-      url       = "https://twitter.com/hashtag/apéro"
-  [[params.social]]
-      icon      = "impactstory" # icon name without the 'fa-'
-      icon_pack = "ai"
-      url       = "https://impactstory.org/u/0000-0002-8082-1890"
-  [[params.social]]
-      icon      = "orcid" # icon name without the 'fa-'
-      icon_pack = "ai"
-      url       = "http://orcid.org/0000-0002-8082-1890"
-  [[params.social]]
-      icon      = "rss" # icon name without the 'fa-'
-      icon_pack = "fas"
-      url       = "/blog/index.xml"
+      url       = "https://x.com/e__adame"
 
 [taxonomies]
   category = "categories"
@@ -139,53 +118,40 @@ enableEmoji = true
 
 [menu]
   # Configure header 
-  [[menu.header]]
-    name = "About"
-    title = "About Blogophonic"
-    url = "/about/"
-    weight = 1
+
   [[menu.header]]
     name = "Blog"
     title = "Blog"
     url = "/blog/"
     weight = 2
   [[menu.header]]
-    name = "Projects"
-    title = "Project Portfolio"
+    name = "Proyectos"
+    title = "Portafolio de proyectos"
     url = "/project/"
     weight = 3
   [[menu.header]]
-    name = "Talks"
-    title = "Talks"
+    name = "Temas de interés"
+    title = "Interés"
     url = "/talk/"
     weight = 4
-  [[menu.header]]
-    name = "A collection"
-    title = "A collection"
-    url = "/collection/"
-    weight = 5
-  [[menu.header]]
-    name = "Elements"
-    title = "Element Page"
-    url = "/elements/"
-    weight = 6
+
     
   # Configure footer  
   [[menu.footer]]
-    name = "License"
-    title = "License"
+    name = "Licencia"
+    title = "Licencia"
     url = "/license/"
     weight = 1
   [[menu.footer]]
-    name = "Contact"
-    title = "Contact form"
+    name = "Contacto"
+    title = "Formato de contacto"
     url = "/contact/"
     weight = 2
-  [[menu.footer]]
-    name = "Contributors"
-    title = "Contributors"
-    url = "/contributors/"
-    weight = 3
+  #[[menu.footer]]
+  #  name = "Contributors"
+  #  title = "Contributors"
+  #  url = "/contributors/"
+  #  weight = 3
 
 # see https://gohugo.io/about/hugo-and-gdpr/    
 [privacy]
@@ -195,9 +161,6 @@ enableEmoji = true
     disable = false
     anonymizeIP = true
     respectDoNotTrack = true
-  [privacy.instagram]
-    disable = false
-    simple = true
   [privacy.x]
     disable = false
     enableDNT = true
